@@ -1,0 +1,115 @@
+/* Glaobal*/
+.bg-Primary-Color {
+    background-color: #0B0E13;
+}
+
+.bg-Secondary-Color {
+    background-color: #A5CE1A;
+}
+
+.border-Primary-Color {
+    --bs-border-color: #A5CE1A;
+}
+
+.Primary-Color {
+    color: #A5CE1A;
+}
+
+.bg-t {
+    background-color: transparent;
+}
+
+.bg-r {
+    background-color: #1A1A1A;
+}
+
+.bg-rr {
+    background-color: #1E2939;
+}
+.bg-rrr{
+    background-color: #0E141F;
+}
+
+.Color-W {
+    color: white;
+}
+a{
+    text-decoration: none;
+    color:white;
+}
+/* Start Navbar */
+.nav-item .nav-link.active {
+    color: #A5CE1A;
+}
+
+.nav-item .nav-link::selection {
+    background-color: #A5CE1A;
+    color: black;
+}
+
+.nav-item .nav-link {
+    color: white;
+}
+
+.nav-item .nav-link:hover {
+    color: #A5CE1A;
+}
+
+.M-W-30 {
+    max-width: 480px;
+}
+
+/* End Navbar */
+/* ================================================ */
+/* Start Hero Section */
+header {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url(../img/hero.png);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+button.spichial {
+    color: #A5CE1A;
+    background-color: transparent;
+}
+
+.hero-content-r .padge {
+    top: 95%;
+    left: -20px;
+}
+
+/* End Hero Section */
+/* Start our games Section  */
+.slide img:hover {
+    transform: scale(1.15);
+}
+
+.slide .badge {
+    bottom: 90%;
+}
+
+.slide .badge-2 {
+    bottom: 90%;
+    left: 0.5%;
+}
+
+.carousel-control-next {
+    width: 50px !important;
+    height: 50px !important;
+}
+
+.carousel-control-prev {
+    width: 50px !important;
+    height: 50px !important;
+}
+
+/*  */
+/* Start logo section */
+.logo .logo-c {
+    flex: 0 0 auto;
+    width: calc(100% / 12);
+}
+.card-1{
+    top:60%;
+}
